@@ -1,0 +1,1289 @@
+{
+  "common": {
+    "siteName": "RiyaStudio",
+    "phone": "+91 00000 00000",
+    "email": "hello@xyz.com",
+    "address": "San Francisco, CA, USA",
+    "socialLinks": {
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com",
+      "youtube": "https://youtube.com",
+      "pinterest": "https://pinterest.com"
+    }
+  },
+  "RiyaStudio": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Topbar": "RiyaStudioTopbar1",
+          "Header": "RiyaStudioHeader1",
+          "Footer": "RiyaStudioFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              { "key": "Banner", "component": "RiyaStudioBanner1" },
+              { "key": "About", "component": "RiyaStudioAbout1" },
+              { "key": "WhyChooseUs", "component": "RiyaStudioWhyChooseUs1" },
+              { "key": "Collections", "component": "RiyaStudioCollections1" },
+              { "key": "HowWeCreate", "component": "RiyaStudioHowWeCreate1" },
+              { "key": "CaseStudies", "component": "RiyaStudioCaseStudies1" },
+              { "key": "Team", "component": "RiyaStudioTeam1" },
+              { "key": "Testimonials", "component": "RiyaStudioTestimonials1" },
+              { "key": "Gallery", "component": "RiyaStudioGallery1" },
+              { "key": "Blog", "component": "RiyaStudioBlog1" },
+              { "key": "Newsletter", "component": "RiyaStudioNewsletter1" },
+              { "key": "FAQ", "component": "RiyaStudioFAQ1" },
+              { "key": "Contact", "component": "RiyaStudioContact1" }
+            ]
+          },
+          "about": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "About", "component": "RiyaStudioAbout1" },
+              { "key": "WhyChooseUs", "component": "RiyaStudioWhyChooseUs1" },
+              { "key": "Testimonials", "component": "RiyaStudioTestimonials1" }
+            ]
+          },
+          "timeline": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Timeline", "component": "RiyaStudioTimeline1" }
+            ]
+          },
+          "resume": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Resume", "component": "RiyaStudioResume1" }
+            ]
+          },
+          "now": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Now", "component": "RiyaStudioNow1" }
+            ]
+          },
+          "uses": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Uses", "component": "RiyaStudioUses1" }
+            ]
+          },
+          "bookshelf": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Bookshelf", "component": "RiyaStudioBookshelf1" }
+            ]
+          },
+          "collections": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Collections", "component": "RiyaStudioCollections1" }
+            ]
+          },
+          "collection-detail": {
+            "expand": "collectionItems",
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "CollectionDetail", "component": "RiyaStudioCollectionDetail1" }
+            ]
+          },
+          "case-studies": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "CaseStudies", "component": "RiyaStudioCaseStudies1" }
+            ]
+          },
+          "case-study-detail": {
+            "expand": "caseStudyItems",
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "CaseStudyDetail", "component": "RiyaStudioCaseStudyDetail1" }
+            ]
+          },
+          "gallery": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Gallery", "component": "RiyaStudioGallery1" }
+            ]
+          },
+          "blog": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Blog", "component": "RiyaStudioBlog1" }
+            ]
+          },
+          "blog-detail": {
+            "expand": "blogItems",
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "BlogDetail", "component": "RiyaStudioBlogDetail1" }
+            ]
+          },
+          "testimonials": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Testimonials", "component": "RiyaStudioTestimonials1" }
+            ]
+          },
+          "faq": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "FAQ", "component": "RiyaStudioFAQ1" }
+            ]
+          },
+          "subscribe": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Newsletter", "component": "RiyaStudioNewsletter1" }
+            ]
+          },
+          "contact": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Contact", "component": "RiyaStudioContact1" }
+            ]
+          },
+          "privacy-policy": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Legal", "component": "RiyaStudioPrivacyPolicy1" }
+            ]
+          },
+          "terms": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Legal", "component": "RiyaStudioTerms1" }
+            ]
+          },
+          "disclaimer": {
+            "components": [
+              { "key": "PageBanner", "component": "RiyaStudioInnerBanner1" },
+              { "key": "Legal", "component": "RiyaStudioDisclaimer1" }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Topbar": {
+        "variants": {
+          "RiyaStudioTopbar1": {
+            "text": ["Visual Portfolios & Editorial Journals"],
+            "phone": "+91 00000 00000",
+            "email": "hello@xyz.com",
+            "hours": " ",
+            "location": "San Francisco, CA, USA",
+            "socialLinks": [
+              { "label": "instagram", "href": "https://instagram.com" },
+              { "label": "linkedin", "href": "https://linkedin.com" },
+              { "label": "youtube", "href": "https://youtube.com" },
+              { "label": "pinterest", "href": "https://pinterest.com" }
+            ],
+            "buttons": [{ "label": "READ BLOGS", "href": "/blog" }]
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "RiyaStudioHeader1": {
+            "logo": "RiyaStudio",
+            "logoImage": "/logo.png",
+            "highlightWord": "Studio",
+            "tagline": "DESIGN • STORIES • CHRONICLES",
+            "callPrompt": "Studio Desk",
+            "sosButton": { "label": "NOW PAGE", "href": "/now" },
+            "menu": [
+              { "label": "Home", "href": "/" },
+              {
+                "label": "About",
+                "href": "/about",
+                "hasDropdown": true,
+                "children": [
+                  { "label": "Our Story", "href": "/about" },
+                  { "label": "Timeline", "href": "/timeline" },
+                  { "label": "Resume", "href": "/resume" },
+                  { "label": "What I Am Doing Now", "href": "/now" },
+                  { "label": "Uses & Desk Setup", "href": "/uses" },
+                  { "label": "Bookshelf", "href": "/bookshelf" }
+                ]
+              },
+              {
+                "label": "Collections",
+                "href": "/collections",
+                "hasDropdown": true,
+                "children": [
+                  { "label": "Editorial UI Systems", "href": "/collections/editorial-ui-systems" },
+                  { "label": "Travel & City Chronicles", "href": "/collections/travel-city-chronicles" },
+                  { "label": "Visual Identity Boards", "href": "/collections/visual-identity-boards" },
+                  { "label": "Books & Reading Notes", "href": "/collections/books-reading-notes" }
+                ]
+              },
+              { "label": "Case Studies", "href": "/case-studies" },
+              { "label": "Gallery", "href": "/gallery" },
+              { "label": "Journal", "href": "/blog" },
+              { "label": "FAQ", "href": "/faq" },
+              { "label": "Contact", "href": "/contact" }
+            ],
+            "buttons": [{ "label": "Subscribe", "href": "/subscribe" }]
+          }
+        }
+      },
+      "PageBanner": {
+        "variants": {
+          "RiyaStudioInnerBanner1": 
+          {
+            "backgroundImage": "/case1.webp",
+            "overlayColor": "rgba(11, 13, 25, 0.86)"
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "RiyaStudioBanner1":
+           {
+            "backgroundImage": "/hero1.webp",
+            "backgroundImageTitle": "Vibrant editorial design studio and visual journal",
+            "pretitle": " ",
+            "title": "Vibrant Stories. Thoughtful Craft.",
+            "titleStart": "Vibrant",
+            "titleHighlight": "Stories.",
+            "titleEnd": "Thoughtful Craft.",
+            "desc": "A personal portfolio and editorial journal celebrating expressive visual design, everyday chronicles, and curated creative work.",
+            "phone": "+91 00000 00000",
+            "phoneLabel": "Studio Inquiries",
+            "slides": [
+              {
+                "pretitle": " ",
+                "titleStart": "Vibrant",
+                "titleHighlight": "Stories.",
+                "titleEnd": "Thoughtful Craft.",
+                "description": "A personal portfolio and editorial journal celebrating expressive visual design, everyday chronicles, and curated creative work.",
+                "backgroundImage": "/hero1.webp"
+              },
+              {
+                "pretitle": " ",
+                "titleStart": "Bold",
+                "titleHighlight": "Color & Type",
+                "titleEnd": "Systems",
+                "description": "Balanced grids, warm sunset hues, neon cyan highlights, and magazine-inspired layouts built for clear reading.",
+                "backgroundImage": "/hero2.webp"
+              },
+              {
+                "pretitle": " ",
+                "titleStart": "Slow",
+                "titleHighlight": "Chronicles",
+                "titleEnd": "& Reflections",
+                "description": "Personal essays, books that stay with you, and unhurried walks captured in one cohesive space.",
+                "backgroundImage": "/collection4.webp"
+              }
+            ],
+            "segments": [
+              {
+                "label": "PORTFOLIO",
+                "rates": [
+                  { "service": "Editorial Identity & Showcase", "price": "6 Case Studies" },
+                  { "service": "Curated Visual Collections", "price": "4 Divisions" },
+                  { "service": "Motion & Layout System", "price": "Responsive" }
+                ]
+              },
+              {
+                "label": "JOURNAL",
+                "rates": [
+                  { "service": "Design & Visual Essays", "price": "Weekly Notes" },
+                  { "service": "Travel & Life Chronicles", "price": "Field Stories" },
+                  { "service": "Bookshelf & Reading Log", "price": "Curated List" }
+                ]
+              }
+            ],
+            "buttons": [
+              { "label": "Explore Case Studies", "href": "/case-studies" },
+              { "label": "Read Journal", "href": "/blog" }
+            ],
+            "stats": [
+              { "value": "28", "label": "Dedicated Pages" },
+              { "value": "06", "label": "Featured Essays" },
+              { "value": "06", "label": "Case Studies" },
+              { "value": "04", "label": "Core Pillars" }
+            ],
+            "tickerItems": [
+              "DESIGN • STORIES • CHRONICLES — PERSONAL EDITORIAL ARCHIVE",
+              "MAGENTA, CYAN & SUNSET ORANGE VISUAL IDENTITY",
+              "CURATED CASE STUDIES, ESSAYS, BOOKSHELF & NOW LOG"
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "RiyaStudioAbout1": {
+            "pretitle": "ABOUT THE STUDIO",
+            "title": "Where Expressive Design Meets Everyday Stories",
+            "desc": "Built as a personal home on the web for visual design work, long-form essays, reading notes, and quiet travel memories.",
+            "sideImage": "/about.webp",
+            "sideImageTitle": "Creative desk and editorial notes",
+            "experienceYears": "2026",
+            "experienceLabel": "Edition — Design & Chronicles",
+            "highlights": [
+              "Cohesive magazine-style visual storytelling",
+              "Structured case studies with clear process notes",
+              "Personal essays on design, books, and slow travel",
+              "Clean, consistent layout across desktop and mobile"
+            ],
+            "buttons": [{ "label": "See Timeline", "href": "/timeline" }],
+            "stats": [
+              { "value": "28", "label": "Pages" },
+              { "value": "12", "label": "Stories & Works" },
+              { "value": "03", "label": "Books Featured" },
+              { "value": "100%", "label": "JSON Driven" }
+            ]
+          }
+        }
+      },
+      "Collections": {
+        "variants": {
+          "RiyaStudioCollections1": {
+            "pretitle": "OUR COLLECTIONS",
+            "title": "Four Creative Pillars",
+            "titleHighlight": "Pillars",
+            "desc": "Explore focused collections across interface design, travel stories, visual boards, and reading notes.",
+            "categories": ["All", "Design", "Chronicles", "Visuals", "Reading"],
+            "collectionItems": [
+              {
+                "slug": "editorial-ui-systems",
+                "code": "C-1",
+                "category": "Design",
+                "image": "/collection1.webp",
+                "alt": "Editorial interface layouts and typography",
+                "title": "Editorial UI Systems",
+                "infoTitle": "Magazine Grids & Visual Hierarchy",
+                "description": "Expressive layouts pairing bold serif titles, balanced spacing, and vibrant accents.",
+                "body": "Focused on clear visual rhythm, readable typography scales, and purposeful color contrast that keeps every screen easy to scan.",
+                "duration": "Ongoing",
+                "warranty": "Curated Series",
+                "price": "06 Works",
+                "keyBenefits": [
+                  "Clear typographic hierarchy and rhythm",
+                  "Responsive grids for every screen size",
+                  "Consistent spacing and card proportions"
+                ],
+                "button": { "label": "Open Collection", "href": "/collections/editorial-ui-systems" }
+              },
+              {
+                "slug": "travel-city-chronicles",
+                "code": "C-2",
+                "category": "Chronicles",
+                "image": "/collection2.webp",
+                "alt": "Evening walks and travel chronicles",
+                "title": "Travel & City Chronicles",
+                "infoTitle": "Unhurried Walks & Local Moments",
+                "description": "Short observations from quiet corners, evening chai stops, and unhurried journeys.",
+                "body": "Capturing how places feel at dusk, the small details that stay with you, and the calm that comes from stepping away from rush.",
+                "duration": "Seasonal",
+                "warranty": "Field Notes",
+                "price": "08 Stories",
+                "keyBenefits": [
+                  "Grounded observations from real places",
+                  "Atmospheric visual pairing",
+                  "Honest, unhurried reflection"
+                ],
+                "button": { "label": "Open Collection", "href": "/collections/travel-city-chronicles" }
+              },
+              {
+                "slug": "visual-identity-boards",
+                "code": "C-3",
+                "category": "Visuals",
+                "image": "/collection3.webp",
+                "alt": "Vibrant color palettes and brand moodboards",
+                "title": "Visual Identity Boards",
+                "infoTitle": "Color, Contrast & Brand Marks",
+                "description": "Explorations in magenta, cyan, sunset orange, and deep night tones.",
+                "body": "Testing how lively color palettes behave on dark canvases while preserving legibility and warmth.",
+                "duration": "2026",
+                "warranty": "Palette Study",
+                "price": "12 Boards",
+                "keyBenefits": [
+                  "High-contrast color combinations",
+                  "Distinct brand mark proportions",
+                  "Cohesive mood across sections"
+                ],
+                "button": { "label": "Open Collection", "href": "/collections/visual-identity-boards" }
+              },
+              {
+                "slug": "books-reading-notes",
+                "code": "C-4",
+                "category": "Reading",
+                "image": "/collection4.webp",
+                "alt": "Books and personal reading notes",
+                "title": "Books & Reading Notes",
+                "infoTitle": "Stories That Stay With You",
+                "description": "Reflections on Hindi literature, character depth, and lines worth keeping.",
+                "body": "Notes from novels and essays that shaped how I look at timing, relationships, and everyday life.",
+                "duration": "Ongoing",
+                "warranty": "Personal Log",
+                "price": "05 Guides",
+                "keyBenefits": [
+                  "Thoughtful literary reflections",
+                  "Key themes and memorable lines",
+                  "Linked directly to the Bookshelf"
+                ],
+                "button": { "label": "Open Collection", "href": "/collections/books-reading-notes" }
+              }
+            ],
+            "buttons": [{ "label": "All Collections", "href": "/collections" }],
+            "breadcrumb": [
+              { "label": "Home", "href": "/" },
+              { "label": "Collections", "href": "/collections" }
+            ],
+            "detail": {
+              "notFoundTitle": "Collection not found",
+              "backLabel": "Back to collections",
+              "primaryCtaLabel": "Get in Touch",
+              "secondaryCtaLabel": "All Collections",
+              "breadcrumbParentLabel": "Collections"
+            }
+          }
+        }
+      },
+      "CollectionDetail": {
+        "variants": {
+          "RiyaStudioCollectionDetail1": {
+            "helpCard": {
+              "eyebrow": "CREATIVE INQUIRY",
+              "title": "Want to Collaborate or Share Notes?",
+              "subtitle": "Reach out regarding visual design work, editorial features, or creative projects.",
+              "buttonLabel": "Contact Studio"
+            },
+            "sidebarTitle": "Collections",
+            "overviewExtraNote": "Every collection is organized around clarity, visual balance, and authentic context.",
+            "benefitsHeadingPrefix": "Highlights of",
+            "checklistHeading": "Collection Standards",
+            "extraChecklistItem": "Responsive layout verified across desktop and mobile",
+            "processHeading": "How Each Piece Comes Together",
+            "quickHighlightLabels": {
+              "turnaround": "Cadence",
+              "warranty": "Format",
+              "tariff": "Scope",
+              "partsGrade": "Theme",
+              "partsGradeValue": "Vibrant Editorial"
+            }
+          }
+        }
+      },
+      "HowWeCreate": {
+        "variants": {
+          "RiyaStudioHowWeCreate1": {
+            "pretitle": "CREATIVE PROCESS",
+            "title": "How Ideas Take Shape",
+            "titleHighlight": "Take Shape",
+            "desc": "A steady four-step rhythm from initial spark to finished page.",
+            "steps": [
+              {
+                "step": "01",
+                "title": "Observe & Collect",
+                "desc": "Gather references, quotes, sketches, and real observations without rushing."
+              },
+              {
+                "step": "02",
+                "title": "Structure the Story",
+                "desc": "Organize sections, headings, and supporting details so the flow feels natural."
+              },
+              {
+                "step": "03",
+                "title": "Style & Animate",
+                "desc": "Apply vibrant color accents, crisp typography, and smooth motion transitions."
+              },
+              {
+                "step": "04",
+                "title": "Review & Refine",
+                "desc": "Polish spacing, alignment, and mobile views until every detail feels right."
+              }
+            ],
+            "buttons": [{ "label": "Explore Case Studies", "href": "/case-studies" }]
+          }
+        }
+      },
+      "CaseStudies": {
+        "variants": {
+          "RiyaStudioCaseStudies1": {
+            "pretitle": "CASE STUDIES",
+            "title": "Selected Works & Projects",
+            "titleHighlight": "Projects",
+            "desc": "Detailed look at selected interfaces, design systems, and interactive builds.",
+            "caseStudyItems": [
+              {
+                "slug": "aurora-editorial-showcase",
+                "code": "CS-01",
+                "vehicle": "Editorial Showcase",
+                "title": "Aurora Editorial & Story Hub",
+                "category": "Web Design",
+                "duration": "2026",
+                "gainStat": "28 Pages",
+                "image": "/case1.webp",
+                "alt": "Aurora editorial showcase interface",
+                "summary": "A multi-page personal brand and journal architecture combining vibrant color accents with calm reading spaces.",
+                "executionSteps": [
+                  "Defined page map and centralized content structure",
+                  "Crafted vibrant gradient accents on a deep dark canvas",
+                  "Added smooth section reveals and responsive navigation"
+                ]
+              },
+              {
+                "slug": "katha-reading-archive",
+                "code": "CS-02",
+                "vehicle": "Reading & Notes App",
+                "title": "Katha Reading & Reflection Space",
+                "category": "Interface Craft",
+                "duration": "2026",
+                "gainStat": "Clean Reading",
+                "image": "/case2.webp",
+                "alt": "Katha reading and reflection interface",
+                "summary": "Designed to keep book notes, quotes, and personal essays legible and pleasant to revisit.",
+                "executionSteps": [
+                  "Balanced serif headings with clean body line-height",
+                  "Built structured cards for books and takeaways",
+                  "Refined mobile spacing for one-handed reading"
+                ]
+              },
+              {
+                "slug": "prism-motion-kit",
+                "code": "CS-03",
+                "vehicle": "Motion & UI Kit",
+                "title": "Prism Motion & Card System",
+                "category": "Motion Design",
+                "duration": "2026",
+                "gainStat": "Smooth Flow",
+                "image": "/case3.webp",
+                "alt": "Prism motion and card interface",
+                "summary": "Reusable motion transitions and card layouts that give pages warmth without distraction.",
+                "executionSteps": [
+                  "Standardized entrance and hover motion timing",
+                  "Ensured triggers run cleanly on viewport entry",
+                  "Kept layouts balanced across grid columns"
+                ]
+              }
+            ],
+            "buttons": [{ "label": "View All Case Studies", "href": "/case-studies" }]
+          }
+        }
+      },
+      "CaseStudyDetail": {
+        "variants": {
+          "RiyaStudioCaseStudyDetail1": {
+            "heading": "Project Overview & Execution",
+            "sidebarTitle": "Case Studies",
+            "overviewExtraNote": "Built with attention to typography, color balance, and responsive polish across screens.",
+            "metricsHeading": "Key Highlights",
+            "executionHeading": "Execution Steps",
+            "processHeading": "Quality Check",
+            "helpCard": {
+              "eyebrow": "WORK TOGETHER",
+              "title": "Have a Project in Mind?",
+              "subtitle": "Share what you are building and let us explore how we can work together.",
+              "buttonLabel": "Send a Message"
+            },
+            "quickHighlightLabels": {
+              "vehicle": "Format",
+              "category": "Focus",
+              "duration": "Year",
+              "result": "Highlight"
+            },
+            "ctaButton": { "label": "Start a Conversation", "href": "/contact" }
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "RiyaStudioWhyChooseUs1": {
+            "pretitle": "WHY CHOOSE ME",
+            "title": "Crafted With Care & Clarity",
+            "titleHighlight": "Care & Clarity",
+            "desc": "Every page is designed to feel lively, readable, and easy to navigate.",
+            "whyChooseUsItems": [
+              {
+                "stat": "01",
+                "icon": "Sparkles",
+                "title": "Vibrant Visual Identity",
+                "desc": "Magenta, cyan, and sunset orange accents bring energy without losing readability."
+              },
+              {
+                "stat": "02",
+                "icon": "Layers",
+                "title": "Organized Multi-Page Flow",
+                "desc": "Dedicated pages for stories, projects, timeline, books, and current focus."
+              },
+              {
+                "stat": "03",
+                "icon": "Feather",
+                "title": "Editorial Tone",
+                "desc": "Thoughtful, grounded writing paired with clean visual presentation."
+              },
+              {
+                "stat": "04",
+                "icon": "Compass",
+                "title": "Consistent Craft",
+                "desc": "Uniform spacing, clear hierarchy, and smooth transitions throughout."
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "RiyaStudioTeam1": {
+            "pretitle": "STUDIO VOICE",
+            "title": "Behind the Chronicles",
+            "titleHighlight": "Chronicles",
+            "desc": "The perspective shaping the design, stories, and curated notes here.",
+            "teamItems": [
+              {
+                "slug": "riya-verma",
+                "image": "/portrait-1.webp",
+                "alt": "Riya — Design & Editorial Chronicles",
+                "name": "Riya",
+                "role": "Designer & Storyteller",
+                "experience": "2026 Edition",
+                "certification": "Design • Stories • Chronicles"
+              }
+            ],
+            "buttons": [{ "label": "Read Full About", "href": "/about" }]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "RiyaStudioTestimonials1": {
+            "pretitle": "OUR TESTIMONIALS",
+            "title": "Words From Readers & Collaborators",
+            "desc": "Feedback on layout clarity, visual warmth, and thoughtful execution.",
+            "items": [
+              {
+                "image": "/case3.webp",
+                "alt": "Aarav Mehta",
+                "name": "Aarav Mehta",
+                "role": "Product Designer",
+                "review": "The color contrast and layout pacing make every section feel inviting and easy to read from top to bottom.",
+                "rating": 5
+              },
+              {
+                "image": "/case3.webp",
+                "alt": "Neha Sharma",
+                "name": "Neha Sharma",
+                "role": "Editorial Writer",
+                "review": "Combining portfolio case studies with personal essays and book notes gives the site real character.",
+                "rating": 5
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "RiyaStudioGallery1": {
+            "pretitle": "VISUAL GALLERY",
+            "title": "Frames, Moods & Moments",
+            "desc": "Visual snapshots across design studies, reading corners, and everyday scenes.",
+            "buttons": [{ "label": "Full Gallery", "href": "/gallery" }],
+            "filters": [
+              { "label": "All", "value": "all", "field": "all" },
+              { "label": "Design", "value": "design", "field": "category" },
+              { "label": "Travel", "value": "travel", "field": "category" },
+              { "label": "Books", "value": "books", "field": "category" }
+            ],
+            "galleryItems": [
+              {
+                "image": "/collection4.webp",
+                "alt": "Vibrant color composition study",
+                "title": "Color & Light Study",
+                "category": "design",
+                "body": "Exploring magenta, cyan, and warm orange highlights."
+              },
+              {
+                "image": "/hero2.webp",
+                "alt": "Quiet evening walk and city lights",
+                "title": "Evening Walk & Lights",
+                "category": "travel",
+                "body": "Unhurried moments after sunset."
+              },
+              {
+                "image": "/hero1.webp",
+                "alt": "Open book and notebook on desk",
+                "title": "Pages & Margin Notes",
+                "category": "books",
+                "body": "Stories and lines kept close for rereading."
+              },
+              {
+                "image": "/collection1.webp",
+                "alt": "Editorial grid and serif typography layout",
+                "title": "Editorial Grid Rhythm",
+                "category": "design",
+                "body": "Balancing bold serif headlines with generous white space."
+              },
+              {
+                "image": "/collection2.webp",
+                "alt": "Afternoon tea stop and quiet street corner",
+                "title": "Dusk & Chai Stop",
+                "category": "travel",
+                "body": "Small pauses and warm light during unhurried city walks."
+              },
+              {
+                "image": "/collection4.webp",
+                "alt": "Curated stack of novels and handwritten bookmarks",
+                "title": "Weekend Reading Stack",
+                "category": "books",
+                "body": "Chapters revisited with pencil notes and quiet mornings."
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "RiyaStudioBlog1": {
+            "pretitle": "OUR BLOGS",
+            "title": "Essays & Chronicles",
+            "titleHighlight": "Chronicles",
+            "desc": "Long-form notes on visual craft, creative routines, books, and travel.",
+            "buttons": [{ "label": "All Essays", "href": "/blog" }],
+            "blogItems": [
+              {
+                "slug": "designing-with-warmth-and-contrast",
+                "image": "/case3.webp",
+                "alt": "Designing with warmth and visual contrast",
+                "category": "Design",
+                "date": "DEC 2026",
+                "readTime": "4 min read",
+                "title": "Designing With Warmth and Clear Contrast",
+                "excerpt": "How rich accents and clean spacing help a page feel lively without overwhelming the reader.",
+                "content": [
+                  "A light editorial canvas gives vibrant accents room to breathe when paired with generous margins and clear type hierarchy.",
+                  "Instead of crowding every card, giving each block room makes headings, images, and captions effortless to follow."
+                ],
+                "keyTakeaways": [
+                  "Pair rich accents with calm neutral text",
+                  "Keep card spacing consistent across grids",
+                  "Let typography lead the visual story"
+                ],
+                "href": "/blog/designing-with-warmth-and-contrast"
+              },
+              {
+                "slug": "books-that-stay-with-us",
+                "image": "/hero2.webp",
+                "alt": "Books and quiet stories",
+                "category": "Bookshelf",
+                "date": "NOV 2026",
+                "readTime": "4 min read",
+                "title": "Stories That Stay Long After You Close the Book",
+                "excerpt": "Thoughts on novels with emotional honesty, quiet settings, and memorable characters.",
+                "content": [
+                  "Some stories stay in your mind for years because of a single scene, a conversation, or a quiet truth about growing up.",
+                  "Revisiting favorite books often reveals something new depending on where you are in life."
+                ],
+                "keyTakeaways": [
+                  "Honest characters outlast clever plot tricks",
+                  "Rereading brings fresh perspective over time"
+                ],
+                "href": "/blog/books-that-stay-with-us"
+              },
+              {
+                "slug": "slow-chronicles-on-the-road",
+                "image": "/hero1.webp",
+                "alt": "Slow travel and open air",
+                "category": "Chronicles",
+                "date": "OCT 2026",
+                "readTime": "5 min read",
+                "title": "Slow Chronicles: Stepping Away From the Rush",
+                "excerpt": "What changes when you slow down for an afternoon walk, a cup of chai, or an unhurried trip.",
+                "content": [
+                  "Stepping away from constant screens for even a couple of hours clears mental clutter and brings back perspective.",
+                  "The best travel memories are often simple, unscripted moments shared with people you care about."
+                ],
+                "keyTakeaways": [
+                  "Slowing down restores creative clarity",
+                  "Small everyday moments hold lasting value"
+                ],
+                "href": "/blog/slow-chronicles-on-the-road"
+              }
+            ]
+          }
+        }
+      },
+      "BlogDetail": {
+        "variants": {
+          "RiyaStudioBlogDetail1": {
+            "authorBio": "Written for RiyaStudio — Design • Stories • Chronicles.",
+            "backButtonText": "Back to Journal",
+            "ctaButton": { "label": "Explore More Stories", "href": "/blog" }
+          }
+        }
+      },
+      "Timeline": {
+        "variants": {
+          "RiyaStudioTimeline1": {
+            "pretitle": "JOURNEY",
+            "title": "Chapters & Milestones",
+            "desc": "A look across key steps in learning, building, and creative exploration.",
+            "items": [
+              {
+                "period": "2026",
+                "title": "Editorial & Interface Craft",
+                "subtitle": "Multi-Page Design & Motion",
+                "detail": "Focused on responsive multi-page builds, clean component structure, and expressive visual themes."
+              },
+              {
+                "period": "2025 — 2026",
+                "title": "Hands-On Product & UI Work",
+                "subtitle": "Web & Mobile Interfaces",
+                "detail": "Built real-world interfaces and refined practical workflows across modern tools."
+              },
+              {
+                "period": "2022 — 2026",
+                "title": "Computer Science & Foundations",
+                "subtitle": "B.Tech Journey",
+                "detail": "Built core technical foundations while exploring design, writing, and personal projects."
+              }
+            ]
+          }
+        }
+      },
+      "Resume": {
+        "variants": {
+          "RiyaStudioResume1": {
+            "pretitle": "CURRICULUM VITAE",
+            "title": "Hannah Brooks — Frontend & Editorial UI Engineer",
+            "desc": "Creative frontend developer and visual storyteller with hands-on experience crafting responsive multi-page web applications, editorial design systems, and interactive user interfaces using modern web technologies.",
+            "summary": "Detail-oriented interface engineer focused on clean component architecture, accessible typography, responsive layouts across desktop and mobile devices, and smooth motion design. Experienced in translating design boards and editorial concepts into fast, maintainable production interfaces.",
+            "contact": {
+              "location": "San Francisco, CA, USA",
+              "email": "hannah.brooks.sample@example.com",
+              "phone": "+1 (415) 555-0194",
+              "availability": "Open to Frontend UI & Creative Tech Roles"
+            },
+            "experience": [
+              {
+                "role": "Frontend & UI Developer Trainee",
+                "company": "Northstar Digital Studio",
+                "period": "Mar 2026 — Sep 2026",
+                "location": "San Francisco, CA, USA",
+                "highlights": [
+                  "Built responsive multi-page web interfaces and custom landing sections using React, Next.js, TypeScript, and Tailwind CSS.",
+                  "Structured JSON-driven content schemas so page sections, navigation menus, and case studies stay consistent and easy to update.",
+                  "Refined mobile spacing, image framing, and interactive states across desktop and mobile viewports based on QA reviews."
+                ]
+              },
+              {
+                "role": "Junior Web & Interface Fellow",
+                "company": "Pacific Editorial Media Lab",
+                "period": "Aug 2025 — Feb 2026",
+                "location": "Seattle, WA, USA",
+                "highlights": [
+                  "Designed clean editorial layouts for digital stories, reading archives, and visual showcase pages with strong typographic hierarchy.",
+                  "Implemented subtle entrance and hover transitions using Framer Motion while respecting reduced-motion preferences.",
+                  "Collaborated with writers and visual designers to align card proportions, color contrast, and section pacing."
+                ]
+              },
+              {
+                "role": "Undergraduate Project Contributor",
+                "company": "West Coast Web & AI Collective",
+                "period": "Jan 2025 — Jul 2025",
+                "location": "Austin, TX, USA",
+                "highlights": [
+                  "Developed clean dashboard views and form workflows for multi-view web applications with structured state handling.",
+                  "Documented UI components and reusable layout patterns for team handoffs and version-controlled releases."
+                ]
+              }
+            ],
+            "skills": [
+              "Next.js (App Router)",
+              "React.js",
+              "React Native",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "Tailwind CSS",
+              "Framer Motion",
+              "HTML5 & Modern CSS",
+              "JSON Schema Design",
+              "Responsive & Mobile-First UI",
+              "Git & GitHub",
+              "Vercel Deployment"
+            ],
+            "projects": [
+              {
+                "name": "Aurora Editorial & Story Hub",
+                "stack": "Next.js, TypeScript, Tailwind CSS, Framer Motion",
+                "description": "Multi-page portfolio and editorial journal architecture featuring structured case studies, collections, reading notes, and responsive navigation."
+              },
+              {
+                "name": "Harbor Reading & Reflection Space",
+                "stack": "React, TypeScript, Tailwind CSS",
+                "description": "Clean reading-focused interface built around serif display headings, balanced line lengths, book notes, and curated visual cards."
+              },
+              {
+                "name": "Prism Motion & Card System",
+                "stack": "React, Framer Motion, Tailwind CSS",
+                "description": "Reusable motion primitives, smooth section transitions, and balanced multi-column card layouts tailored for modern web apps."
+              }
+            ],
+            "education": [
+              {
+                "degree": "Bachelor of Science (B.S.) in Computer Science",
+                "institution": "University of California, Davis",
+                "period": "2022 — 2026",
+                "detail": "Graduated with focus on software engineering, web interfaces, data structures, and applied project development."
+              },
+              {
+                "degree": "High School Diploma",
+                "institution": "Lincoln High School, San Francisco",
+                "period": "2018 — 2022",
+                "detail": "Completed coursework with honors in mathematics and computer science."
+              }
+            ],
+            "certifications": [
+              "Modern Frontend Architecture & Responsive Web Craft",
+              "Interactive UI Motion & Accessibility Fundamentals"
+            ],
+            "languages": ["English (Native)", "Spanish (Conversational)"]
+          }
+        }
+      },
+      "Now": {
+        "variants": {
+          "RiyaStudioNow1": {
+            "pretitle": "CURRENTLY",
+            "title": "What I Am Focused On Now",
+            "desc": "A living snapshot of what is occupying my time, creative energy, and daily routines right now.",
+            "items": [
+              {
+                "title": "Multi-Page Editorial Builds",
+                "status": "In Progress",
+                "detail": "Refining light-theme editorial layouts, responsive grids, and smooth Framer Motion transitions across multi-page routes."
+              },
+              {
+                "title": "JSON Schema & Component Polish",
+                "status": "Active",
+                "detail": "Keeping sections cleanly data-driven with consistent typography, spacing, and mobile-first card behavior."
+              },
+              {
+                "title": "Reading & Literary Notes",
+                "status": "Ongoing",
+                "detail": "Re-reading favorite Hindi and English stories, jotting down quotes, and writing short reflections for the journal."
+              },
+              {
+                "title": "Evening Walks & Quiet Reset",
+                "status": "Daily Routine",
+                "detail": "Stepping away from screens in the evening for unhurried walks, hot chai, and mental clarity."
+              },
+              {
+                "title": "Visual Moodboards & Color Studies",
+                "status": "Exploring",
+                "detail": "Experimenting with warm cream surfaces, bold serif headlines, and vibrant pink-orange accents."
+              },
+              {
+                "title": "Curating Case Studies & Archive",
+                "status": "Scheduled",
+                "detail": "Organizing past interface concepts, design notes, and gallery snapshots into clean case study pages."
+              }
+            ]
+          }
+        }
+      },
+      "Uses": {
+        "variants": {
+          "RiyaStudioUses1": {
+            "pretitle": "TOOLS & SETUP",
+            "title": "What I Use Every Day",
+            "desc": "Everyday editor, styling tools, deployment stack, and desk essentials that keep my workflow smooth.",
+            "items": [
+              {
+                "name": "VS Code",
+                "detail": "Primary code editor for TypeScript, Next.js components, and centralized JSON schemas.",
+                "image": "/vs-code.webp",
+                "alt": "Code editor setup for frontend development"
+              },
+              {
+                "name": "Tailwind CSS & Framer Motion",
+                "detail": "Utility-first styling, responsive grids, and subtle entrance/hover motion across pages.",
+                "image": "/tailwind.webp",
+                "alt": "Responsive UI layout and motion design"
+              },
+              {
+                "name": "Git, GitHub & Vercel",
+                "detail": "Branch workflows, version history, and instant preview/production deployments.",
+                "image": "/github.png",
+                "alt": "Version control and live web deployment workflow"
+              },
+              {
+                "name": "Notebook & Reading Desk",
+                "detail": "Physical notebook and pen for rough layout sketches, book quotes, and evening notes.",
+                "image": "/collection3.webp",
+                "alt": "Desk setup with notebook and reading notes"
+              },
+              {
+                "name": "Browser DevTools & Responsive QA",
+                "detail": "Checking mobile breakpoints, spacing, image framing, and typography contrast across screen sizes.",
+                "image": "/case1.webp",
+                "alt": "Responsive screen testing and layout inspection"
+              },
+              {
+                "name": "Warm Tea & Quiet Break Hours",
+                "detail": "Short breaks away from the screen to reset focus and keep long sessions unhurried.",
+                "image": "/collection4.webp",
+                "alt": "Quiet break routine with warm beverage"
+              }
+            ]
+          }
+        }
+      },
+      "Bookshelf": {
+        "variants": {
+          "RiyaStudioBookshelf1": {
+            "pretitle": "BOOKSHELF",
+            "title": "Books That Stayed With Me",
+            "desc": "Novels, essays, and stories worth keeping close and revisiting over time.",
+            "items": [
+              {
+                "title": "Gunaho Ka Devta",
+                "author": "Dharamvir Bharati",
+                "note": "Deeply moving classic Hindi novel with lasting emotional depth and unforgettable characters.",
+                "image": "/book1.jpg",
+                "alt": "Gunaho Ka Devta book cover and reading notes"
+              },
+              {
+                "title": "Deewar Mein Ek Khidki Rehti Thi",
+                "author": "Vinod Kumar Shukla",
+                "note": "Gentle, imaginative storytelling rooted in quiet domestic life and poetic wonder.",
+                "image": "/book2.jpg",
+                "alt": "Deewar Mein Ek Khidki Rehti Thi book showcase"
+              },
+              {
+                "title": "October Junction",
+                "author": "Divya Prakash Dubey",
+                "note": "Warm, relatable reflections on youth, memory, growing up, and life's quiet turns.",
+                "image": "/book3.png",
+                "alt": "October Junction novel aesthetic view"
+              },
+              {
+                "title": "The White Tiger",
+                "author": "Aravind Adiga",
+                "note": "Sharp, candid narrative voice exploring ambition, class contrast, and personal reinvention.",
+                "image": "/book4.webp",
+                "alt": "The White Tiger book card visual"
+              },
+              {
+                "title": "A Fine Balance",
+                "author": "Rohinton Mistry",
+                "note": "Sweeping, human story about resilience, friendship, and hope during turbulent times.",
+                "image": "/case1.webp",
+                "alt": "A Fine Balance literary edition visual"
+              },
+              {
+                "title": "Steal Like an Artist",
+                "author": "Austin Kleon",
+                "note": "Short, practical reminders on collecting influences, keeping a daily notebook, and shipping creative work.",
+                "image": "/case2.webp",
+                "alt": "Steal Like an Artist creative notes visual"
+              }
+            ]
+          }
+        }
+      },
+      "Newsletter": {
+        "variants": {
+          "RiyaStudioNewsletter1": {
+            "pretitle": "NEWSLETTER",
+            "title": "Notes From the Studio",
+            "desc": "Occasional updates when new essays, case studies, or reading notes are published.",
+            "placeholder": "Enter your email address",
+            "buttonLabel": "Subscribe",
+            "privacyNote": "Only occasional notes. No spam."
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "RiyaStudioFAQ1": {
+            "pretitle": "FAQ",
+            "title": "Common Questions",
+            "desc": "Quick answers about this site, its structure, and how to connect.",
+            "sideImage": "/faq-visual.webp",
+            "sideImageTitle": "RiyaStudio overview",
+            "supportCard": {
+              "title": "Want to reach out directly?",
+              "subtitle": "Send a note for collaborations or general inquiries.",
+              "phone": "+91 00000 00000",
+              "email": "hello@xyz.com"
+            },
+            "items": [
+              {
+                "question": "What is RiyaStudio about?",
+                "answer": "It brings together selected design and web projects alongside essays, reading notes, and personal chronicles."
+              },
+              {
+                "question": "How is the content organized?",
+                "answer": "All page sections and items are structured cleanly in JSON so layouts and copy stay consistent across routes."
+              },
+              {
+                "question": "How can I get in touch?",
+                "answer": "Use the Contact page or send an email to the studio address listed in the footer."
+              },
+              {
+                "question": "What kind of projects are featured in Case Studies?",
+                "answer": "Selected multi-page editorial interfaces, reading spaces, and responsive UI systems built with modern web tools."
+              },
+              {
+                "question": "How often are the Journal and Now pages updated?",
+                "answer": "New essays, book notes, and current focus updates are added periodically whenever fresh projects or reflections take shape."
+              },
+              {
+                "question": "Are you open to creative collaborations or frontend work?",
+                "answer": "Yes—feel free to share project details, timelines, or editorial ideas through the Contact page form."
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "RiyaStudioContact1": {
+            "pretitle": "CONTACT",
+            "title": "Get in Touch",
+            "desc": "Have a question, project idea, or note to share? Send a message below.",
+            "office": {
+              "title": "Location",
+              "address": "San Francisco, CA, USA"
+            },
+            "call": {
+              "title": "Phone",
+              "phone": "+91 00000 00000"
+            },
+            "email": {
+              "title": "Email",
+              "email": "hello@xyz.com"
+            },
+            "formHeadingStart": "Send a",
+            "formHeadingHighlight": "Message",
+            "form": {
+              "firstNamePlaceholder": "First Name",
+              "lastNamePlaceholder": "Last Name",
+              "emailPlaceholder": "Email Address",
+              "servicePlaceholder": "Topic (Design, Journal, General)",
+              "messagePlaceholder": "Write your message...",
+              "submitLabel": "Send Message",
+              "successTitle": "Message Sent",
+              "successMessage": "Thanks for reaching out. Your note has been received."
+            },
+            "mapLocation": {
+              "label": "San Francisco, CA, USA",
+"embedUrl": "https://www.google.com/maps?q=San+Francisco,+CA,+USA&output=embed"            }
+          }
+        }
+      },
+      "Legal": {
+        "variants": {
+         "RiyaStudioPrivacyPolicy1": {
+  "pretitle": "PRIVACY & DATA CARE",
+  "title": "Privacy Policy",
+  "sections": [
+    {
+      "heading": "Information We Collect",
+      "body": "When you reach out through the contact form or send an email, we only collect the details you voluntarily share—such as your name, email address, and message content. We do not sell, rent, or trade personal information with third parties."
+    },
+    {
+      "heading": "How Your Information Is Used",
+      "body": "The information you submit is used strictly to respond to your inquiries, collaborate on creative or editorial projects, and improve the overall reading and browsing experience across RiyaStudio."
+    },
+    {
+      "heading": "Cookies, Analytics & Local Storage",
+      "body": "RiyaStudio may use minimal, privacy-friendly browser storage or basic performance metrics to understand page load speed, theme preferences, and general traffic patterns without building invasive personal profiles."
+    },
+    {
+      "heading": "Third-Party Embeds & External Services",
+      "body": "Certain pages include embedded services such as Google Maps or outbound links to social platforms and reading references. Those third-party services operate under their own privacy policies when you interact with them."
+    },
+    {
+      "heading": "Data Retention & Your Choices",
+      "body": "Messages and contact details are kept only as long as needed to follow up on conversations or maintain basic records. You may request access to, correction of, or deletion of your shared contact details anytime via the Contact page."
+    },
+    {
+      "heading": "Policy Updates & Contact",
+      "body": "This Privacy Policy may be updated occasionally as new features or pages are introduced on RiyaStudio. Any revisions will appear directly on this page with updated wording."
+    }
+  ]
+},
+        "RiyaStudioTerms1": {
+  "pretitle": "USAGE & GUIDELINES",
+  "title": "Terms & Conditions",
+  "sections": [
+    {
+      "heading": "Acceptance of Terms",
+      "body": "By visiting or browsing RiyaStudio, you agree to use this website in a respectful, lawful, and non-disruptive manner. If you do not agree with any part of these terms, please refrain from using the site."
+    },
+    {
+      "heading": "Intellectual Property & Original Content",
+      "body": "Unless stated otherwise, all original essays, journal entries, book reflections, layout designs, custom graphics, and portfolio case studies displayed on RiyaStudio belong to their respective creators. You may read, share links to pages, and quote brief excerpts with clear attribution, but republishing full articles, scraping content, or using visual assets commercially without permission is not allowed."
+    },
+    {
+      "heading": "Acceptable Use & Site Integrity",
+      "body": "You agree not to attempt unauthorized access, automated scraping, spam submissions, or any activity that could degrade site performance, interfere with navigation, or compromise the security of RiyaStudio."
+    },
+    {
+      "heading": "Third-Party Links, Media & Embeds",
+      "body": "Pages across RiyaStudio may reference external books, tools, social media profiles, or embedded map services. We are not responsible for the content, availability, terms, or updates on external websites once you leave this domain."
+    },
+    {
+      "heading": "Limitation of Liability",
+      "body": "RiyaStudio is provided on an 'as is' and 'as available' basis without warranties of any kind. We are not liable for any direct, indirect, or incidental losses arising from your use of the website, reliance on published notes, or temporary downtime."
+    },
+    {
+      "heading": "Changes to Terms & Contact",
+      "body": "These Terms & Conditions may be revised from time to time as new features, pages, or guidelines are added. Continued use of RiyaStudio after updates take effect means you accept the revised terms. For questions or feedback, please reach out via the Contact page."
+    }
+  ]
+}
+        
+        }
+      },
+      "Footer": {
+  "variants": {
+    "RiyaStudioFooter1": {
+      "logo": "RiyaStudio",
+      "logoImage": "/logo.png",
+      "highlightWord": "Studio",
+      "tagline": "DESIGN • STORIES • CHRONICLES",
+      "desc": "A personal portfolio and editorial journal for visual design, stories, and chronicles.",
+      "location": "San Francisco, CA, USA",
+      "phone": "+91 00000 00000",
+      "email": "hello@xyz.com",
+      "poweredBy": {
+        "label": "Powered by Lestow",
+        "href": "https://lestow.com"
+      },
+      "quickLinks": [
+        { "label": "Home", "href": "/" },
+        { "label": "About", "href": "/about" },
+        { "label": "Timeline", "href": "/timeline" },
+        { "label": "Resume", "href": "/resume" },
+        { "label": "Case Studies", "href": "/case-studies" },
+        { "label": "Blogs", "href": "/blog" },
+        { "label": "Bookshelf", "href": "/bookshelf" }
+      ],
+      "legalLinks": [
+        { "label": "Privacy Policy", "href": "/privacy-policy" },
+        { "label": "Terms & Conditions", "href": "/terms" },
+        { "label": "Disclaimer", "href": "/disclaimer" },
+        { "label": "FAQ", "href": "/faq" }
+      ],
+      "socialLinks": [
+        { "label": "instagram", "href": "https://instagram.com" },
+        { "label": "linkedin", "href": "https://linkedin.com" },
+        { "label": "youtube", "href": "https://youtube.com" },
+        { "label": "pinterest", "href": "https://pinterest.com" }
+      ],
+      "copyright": "© 2026 RiyaStudio — Design • Stories • Chronicles."
+    }
+  }
+}
+    }
+  }
+}
+
